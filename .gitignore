@@ -1,2 +1,13 @@
 venv
 .DS_Store
+.env
+#pasta com código compilado (bytecode) em cache
+__pycache__/
+#código compilado ou arquivos para otimização
+*.py[cod]
+#código compilado para Jython
+*$py.class
+#a base de dados SQLite
+db.sqlite3
+#arquivos de log
+*.log
